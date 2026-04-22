@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio d'Hélène de Varax — Développeuse web & AI, Product Owner à Paris." />
+  <title>Hélène de Varax — Développeuse & Product Owner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Blobs de fond animés -->
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-mark">H</span>
+      <span class="logo-text">de&nbsp;Varax</span>
+    </a>
+
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-menu" aria-label="Navigation principale">
+      <a href="#about">À propos</a>
+      <a href="#skills">Compétences</a>
+      <a href="#experience">Expériences</a>
+      <a href="#projects">Projets</a>
+      <a href="#education">Formation</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-inner">
+      <p class="hero-eyebrow">
+        <span class="pulse-dot"></span> Disponible pour de nouvelles aventures
+      </p>
+      <h1 class="hero-title">
+        Bonjour, moi&nbsp;c'est <span class="gradient-text">Hélène</span>.<br />
+        Je construis des produits
+        <span class="highlight-word">web</span>,
+        <span class="highlight-word alt">IA</span>,
+        <span class="highlight-word alt-2">et&nbsp;utiles</span>.
+      </h1>
+      <p class="hero-sub">
+        Développeuse full-stack et Product Owner basée à Paris.
+        Je passe du concept à la mise en production avec Ruby&nbsp;on&nbsp;Rails,
+        JavaScript et beaucoup de curiosité.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn btn-ghost">Me contacter →</a>
+      </div>
+
+      <ul class="hero-stats" role="list">
+        <li><strong>5+</strong><span>années en produit digital</span></li>
+        <li><strong>10+</strong><span>acteurs coordonnés</span></li>
+        <li><strong>2</strong><span>pays, 1 ONG</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-card" aria-hidden="true">
+      <div class="card-face">
+        <div class="card-header">
+          <span class="dot r"></span>
+          <span class="dot y"></span>
+          <span class="dot g"></span>
+          <span class="card-file">helene.rb</span>
+        </div>
+        <pre class="card-code"><code><span class="c-k">class</span> <span class="c-c">Helene</span>
+  <span class="c-k">def</span> <span class="c-f">initialize</span>
+    @role     = <span class="c-s">"Dev & Product"</span>
+    @stack    = [<span class="c-s">"Rails"</span>, <span class="c-s">"JS"</span>, <span class="c-s">"SQL"</span>]
+    @energy   = <span class="c-n">:high</span>
+    @coffee   = <span class="c-n">true</span>
+  <span class="c-k">end</span>
+
+  <span class="c-k">def</span> <span class="c-f">ship!</span>
+    <span class="c-s">"From idea → production ✨"</span>
+  <span class="c-k">end</span>
+<span class="c-k">end</span></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="about" class="section about">
+    <div class="section-head">
+      <span class="kicker">01 — À propos</span>
+      <h2>Un profil hybride, <em>produit &amp; code</em>.</h2>
+    </div>
+    <div class="about-grid">
+      <p>
+        Après 5 ans à piloter des produits digitaux chez Publicis et à diriger
+        la communication d'une ONG au Cambodge, j'ai décidé de reprendre la
+        main sur la technique. Je termine une formation intensive
+        <strong>Développement Web &amp; AI</strong> au Wagon.
+      </p>
+      <p>
+        Je travaille à l'intersection du <strong>produit</strong>, du
+        <strong>design</strong> et du <strong>code</strong>&nbsp;: comprendre
+        les utilisateurs, prioriser, puis livrer. J'aime les équipes qui
+        avancent vite, les interfaces soignées et les produits qui ont du sens.
+      </p>
+      <ul class="about-tags" role="list">
+        <li>🇫🇷 Paris</li>
+        <li>🗣️ FR — EN</li>
+        <li>🎓 Le Wagon · EMLV · IIM</li>
+        <li>💜 Produits qui aident</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section id="skills" class="section skills">
+    <div class="section-head">
+      <span class="kicker">02 — Compétences</span>
+      <h2>Ma <em>boîte à outils</em>.</h2>
+    </div>
+
+    <div class="skills-grid">
+      <article class="skill-card c1">
+        <h3>Développement web</h3>
+        <ul>
+          <li>Ruby</li><li>Ruby on Rails</li><li>JavaScript</li>
+          <li>HTML</li><li>CSS</li><li>Bootstrap</li>
+          <li>Git &amp; GitHub</li><li>WordPress</li>
+        </ul>
+      </article>
+
+      <article class="skill-card c2">
+        <h3>Données &amp; recherche</h3>
+        <ul>
+          <li>SQL</li><li>PostgreSQL</li>
+          <li>Elasticsearch</li><li>Algolia</li>
+          <li>Python (notions)</li>
+        </ul>
+      </article>
+
+      <article class="skill-card c3">
+        <h3>Produit &amp; gestion</h3>
+        <ul>
+          <li>User stories</li><li>Backlog &amp; priorisation</li>
+          <li>UAT</li><li>Jira · Trello · Notion · Slite</li>
+          <li>Méthodes agiles</li>
+        </ul>
+      </article>
+
+      <article class="skill-card c4">
+        <h3>Marketing &amp; data</h3>
+        <ul>
+          <li>Google Analytics</li><li>Google Ads</li>
+          <li>SEO &amp; web analytics</li>
+          <li>A/B testing</li><li>Plateformes DSP</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- EXPÉRIENCES -->
+  <section id="experience" class="section experience">
+    <div class="section-head">
+      <span class="kicker">03 — Expériences</span>
+      <h2>Là où j'ai <em>appris, livré, grandi</em>.</h2>
+    </div>
+
+    <ol class="timeline" role="list">
+      <li class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-meta">
+            <span class="tl-date">09/2023 — 04/2024</span>
+            <span class="tl-place">Phnom Penh, Cambodge</span>
+          </div>
+          <h3>Responsable communication</h3>
+          <p class="tl-org">ONG Toutes à l'école</p>
+          <ul>
+            <li>Gestion opérationnelle d'équipes en contexte multiculturel.</li>
+            <li>Refonte de l'organisation interne : <strong>-30% de délais</strong> de production.</li>
+            <li>Lancement d'une newsletter interne touchant <strong>+200 employés</strong>.</li>
+            <li>Stratégie éditoriale planifiée sur 6 mois, contenus multimédias.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-meta">
+            <span class="tl-date">09/2022 — 08/2023</span>
+            <span class="tl-place">Paris</span>
+          </div>
+          <h3>Product Owner</h3>
+          <p class="tl-org">Publicis Groupe</p>
+          <ul>
+            <li>Pilotage produit web/mobile, coordination de <strong>+10 acteurs</strong> internes et externes.</li>
+            <li>Rédaction des user stories, critères d'acceptation et workflows.</li>
+            <li>Priorisation du backlog et amélioration du taux de conversion.</li>
+            <li>Gestion des releases : tests fonctionnels, UAT, reporting mensuel.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-meta">
+            <span class="tl-date">09/2021 — 08/2022</span>
+            <span class="tl-place">Paris</span>
+          </div>
+          <h3>Chargée trading &amp; opérations digitales</h3>
+          <p class="tl-org">Publicis Média</p>
+          <ul>
+            <li>Gestion d'un client externe, coordination de <strong>+12 régies</strong>.</li>
+            <li>Pilotage des investissements media via plateformes programmatiques (DSP).</li>
+            <li>A/B testing, analyses de performance et recommandations budgétaires.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projects" class="section projects">
+    <div class="section-head">
+      <span class="kicker">04 — Projets</span>
+      <h2>Ce que j'ai <em>construit</em> récemment.</h2>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-visual v1">
+          <span class="chip">SaaS · IA</span>
+          <div class="mock-ui">
+            <div class="mock-bar"></div>
+            <div class="mock-lines">
+              <div></div><div></div><div style="width:60%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Plateforme SaaS marketing assistée par IA</h3>
+          <p class="project-date">03/2026 — 04/2026 · Paris</p>
+          <p>
+            Application full-stack Ruby&nbsp;on&nbsp;Rails intégrant une API IA
+            pour générer des stratégies marketing personnalisées.
+          </p>
+          <ul class="project-tags">
+            <li>Rails (MVC)</li><li>PostgreSQL</li><li>API IA</li>
+            <li>HTML/CSS/JS</li><li>Git</li>
+          </ul>
+          <p class="project-meta">👥 Équipe de 4 — branches, PR, code reviews</p>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-visual v2">
+          <span class="chip">Vitrine · Branding</span>
+          <div class="mock-ui">
+            <div class="mock-hero"></div>
+            <div class="mock-grid">
+              <div></div><div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Site vitrine — Artiste indépendant</h3>
+          <p class="project-date">11/2024 — 01/2026 · Paris</p>
+          <p>
+            Conception complète d'un site vitrine&nbsp;: architecture, UX,
+            charte graphique, développement front et mise en ligne.
+          </p>
+          <ul class="project-tags">
+            <li>UX / UI</li><li>CMS</li><li>Branding</li>
+            <li>Hébergement</li><li>Google Analytics</li>
+          </ul>
+          <p class="project-meta">🎨 De la direction artistique au déploiement</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FORMATION -->
+  <section id="education" class="section education">
+    <div class="section-head">
+      <span class="kicker">05 — Formation</span>
+      <h2>Mon <em>parcours</em> académique.</h2>
+    </div>
+
+    <div class="edu-grid">
+      <article class="edu-card">
+        <span class="edu-year">2026</span>
+        <h3>Développement Web &amp; AI Software</h3>
+        <p class="edu-school">Le Wagon · Paris</p>
+        <p>
+          Formation intensive&nbsp;: Ruby on Rails, JavaScript, SQL, HTML/CSS,
+          bases de données. Projets full-stack et applications IA, du concept
+          à la mise en production.
+        </p>
+      </article>
+
+      <article class="edu-card">
+        <span class="edu-year">2023</span>
+        <h3>Double Diplôme Digital Marketing &amp; Data Analytics</h3>
+        <p class="edu-school">EMLV &amp; IIM · Paris</p>
+        <p>
+          Stratégie digitale, marketing cross-canal, data analytics, SEO,
+          web analytics, SQL et Python.
+        </p>
+      </article>
+
+      <article class="edu-card">
+        <span class="edu-year">2021</span>
+        <h3>Bachelor Communication Digitale &amp; E-business</h3>
+        <p class="edu-school">IIM · Paris</p>
+        <p>
+          Marketing et communication digitale, gestion de projets transversaux
+          avec des étudiants en ingénierie (ESILV) et en commerce (EMLV).
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="contact-card">
+      <div>
+        <span class="kicker light">06 — Contact</span>
+        <h2>Travaillons <em>ensemble</em>.</h2>
+        <p>
+          Une idée de produit, une mission, ou juste envie d'échanger sur la
+          tech ? Je réponds vite ☕
+        </p>
+      </div>
+
+      <ul class="contact-list" role="list">
+        <li>
+          <span>Email</span>
+          <a href="mailto:devarax.helene1@gmail.com">devarax.helene1@gmail.com</a>
+        </li>
+        <li>
+          <span>Téléphone</span>
+          <a href="tel:+33644207313">06 44 20 73 13</a>
+        </li>
+        <li>
+          <span>LinkedIn</span>
+          <a href="http://www.linkedin.com/in/helene-devarax" target="_blank" rel="noopener">/in/helene-devarax</a>
+        </li>
+        <li>
+          <span>GitHub</span>
+          <a href="https://github.com/devaraxhelene1-dotcom" target="_blank" rel="noopener">@devaraxhelene1-dotcom</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Hélène de Varax — Fait avec ❤️ à Paris.</p>
+    <a href="#hero" class="back-top" aria-label="Revenir en haut">↑</a>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
