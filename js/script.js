@@ -78,4 +78,38 @@ document.addEventListener('DOMContentLoaded', () => {
 
   window.addEventListener('scroll', highlight, { passive: true });
   highlight();
+
+  /* ---------- Modale étude de cas ---------- */
+  const openCase = (id) => {
+    const modal = document.getElementById(`case-${id}`);
+    if (!modal) return;
+    modal.hidden = false;
+    document.body.classList.add('case-open');
+    modal.querySelector('.case-close')?.focus();
+  };
+
+  const closeCase = (modal) => {
+    modal.hidden = true;
+    document.body.classList.remove('case-open');
+  };
+
+  document.querySelectorAll('[data-open-case]').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openCase(btn.dataset.openCase);
+    });
+  });
+
+  document.querySelectorAll('.case-modal').forEach(modal => {
+    modal.querySelectorAll('[data-close-case]').forEach(el => {
+      el.addEventListener('click', () => closeCase(modal));
+    });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    document.querySelectorAll('.case-modal').forEach(modal => {
+      if (!modal.hidden) closeCase(modal);
+    });
+  });
 });

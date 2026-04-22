@@ -47,7 +47,7 @@
         <span class="pulse-dot"></span> Disponible pour de nouvelles aventures
       </p>
       <h1 class="hero-title">
-        Bonjour, moi&nbsp;c'est <span class="gradient-text">Hélène</span>.<br />
+        Bonjour, je m'apelle <span class="gradient-text">Hélène</span>.<br />
         Je construis des produits
         <span class="highlight-word">web</span>,
         <span class="highlight-word alt">IA</span>,
@@ -239,18 +239,18 @@
     </div>
 
     <div class="projects-grid">
-      <article class="project-card">
-        <div class="project-visual v1">
+      <article class="project-card" data-case="franklin">
+        <div class="project-visual v1 has-preview">
           <span class="chip">SaaS · IA</span>
-          <div class="mock-ui">
-            <div class="mock-bar"></div>
-            <div class="mock-lines">
-              <div></div><div></div><div style="width:60%"></div>
-            </div>
-          </div>
+          <img
+            src="assets/franklin/01-hero.png"
+            alt="Aperçu de la landing page Franklin"
+            class="project-preview"
+            loading="lazy"
+          />
         </div>
         <div class="project-body">
-          <h3>Plateforme SaaS marketing assistée par IA</h3>
+          <h3>Franklin — SaaS marketing assisté par IA</h3>
           <p class="project-date">03/2026 — 04/2026 · Paris</p>
           <p>
             Application full-stack Ruby&nbsp;on&nbsp;Rails intégrant une API IA
@@ -261,21 +261,24 @@
             <li>HTML/CSS/JS</li><li>Git</li>
           </ul>
           <p class="project-meta">👥 Équipe de 4 — branches, PR, code reviews</p>
+          <button type="button" class="project-cta" data-open-case="franklin">
+            Voir l'étude de cas →
+          </button>
         </div>
       </article>
 
-      <article class="project-card">
-        <div class="project-visual v2">
+      <article class="project-card" data-case="marie-louise">
+        <div class="project-visual v2 has-preview">
           <span class="chip">Vitrine · Branding</span>
-          <div class="mock-ui">
-            <div class="mock-hero"></div>
-            <div class="mock-grid">
-              <div></div><div></div><div></div><div></div>
-            </div>
-          </div>
+          <img
+            src="assets/marie-louise/01-home.png"
+            alt="Aperçu du site de Marie-Louise Prugnat, sculptrice"
+            class="project-preview"
+            loading="lazy"
+          />
         </div>
         <div class="project-body">
-          <h3>Site vitrine — Artiste indépendant</h3>
+          <h3>Marie-Louise Prugnat — Site vitrine sculptrice</h3>
           <p class="project-date">11/2024 — 01/2026 · Paris</p>
           <p>
             Conception complète d'un site vitrine&nbsp;: architecture, UX,
@@ -286,6 +289,9 @@
             <li>Hébergement</li><li>Google Analytics</li>
           </ul>
           <p class="project-meta">🎨 De la direction artistique au déploiement</p>
+          <button type="button" class="project-cta" data-open-case="marie-louise">
+            Voir l'étude de cas →
+          </button>
         </div>
       </article>
     </div>
@@ -369,6 +375,214 @@
     <p>© <span id="year"></span> Hélène de Varax — Fait avec ❤️ à Paris.</p>
     <a href="#hero" class="back-top" aria-label="Revenir en haut">↑</a>
   </footer>
+
+  <!-- MODALE — Étude de cas -->
+  <div
+    class="case-modal"
+    id="case-franklin"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="case-franklin-title"
+    hidden
+  >
+    <div class="case-backdrop" data-close-case></div>
+    <div class="case-dialog" role="document">
+      <button
+        type="button"
+        class="case-close"
+        data-close-case
+        aria-label="Fermer l'étude de cas"
+      >×</button>
+
+      <header class="case-head">
+        <span class="kicker">Étude de cas · SaaS · IA</span>
+        <h2 id="case-franklin-title">Franklin</h2>
+        <p class="case-tagline">
+          Une plateforme qui transforme une doc produit en stratégie marketing
+          exécutable, jour par jour.
+        </p>
+
+        <div class="case-meta">
+          <div>
+            <span>Période</span>
+            <strong>03/2026 — 04/2026</strong>
+          </div>
+          <div>
+            <span>Rôle</span>
+            <strong>Dev full-stack &amp; Product</strong>
+          </div>
+          <div>
+            <span>Équipe</span>
+            <strong>4 personnes</strong>
+          </div>
+          <div>
+            <span>Stack</span>
+            <strong>Rails · PostgreSQL · API IA · JS</strong>
+          </div>
+        </div>
+      </header>
+
+      <section class="case-block">
+        <h3>Le problème</h3>
+        <p>
+          Les fondateurs de SaaS early-stage perdent des semaines à construire
+          leur stratégie marketing&nbsp;: définir les ICP, choisir les canaux,
+          écrire les angles, planifier les actions. Franklin automatise ce
+          travail en partant d'un simple document produit.
+        </p>
+      </section>
+
+      <section class="case-block">
+        <h3>Ce que j'ai fait</h3>
+        <ul>
+          <li>Conception de l'architecture Rails (MVC) et du schéma PostgreSQL.</li>
+          <li>Intégration d'une API IA pour générer ICP, canaux et angles.</li>
+          <li>Développement front&nbsp;: landing, onboarding, dashboard et calendrier.</li>
+          <li>Collaboration Git&nbsp;: branches, pull requests et code reviews en équipe de 4.</li>
+        </ul>
+      </section>
+
+      <section class="case-gallery">
+        <h3>Parcours utilisateur</h3>
+
+        <figure class="case-shot">
+          <img src="assets/franklin/01-hero.png" alt="Landing page Franklin — Lancez votre SaaS avec une stratégie marketing IA" loading="lazy" />
+          <figcaption>01 — Landing page&nbsp;: la promesse et l'appel à l'action.</figcaption>
+        </figure>
+
+        <figure class="case-shot">
+          <img src="assets/franklin/02-features.png" alt="Section Tout ce dont vous avez besoin — 3 cartes de fonctionnalités" loading="lazy" />
+          <figcaption>02 — Les 3 piliers produit&nbsp;: stratégie, automation, pilotage.</figcaption>
+        </figure>
+
+        <figure class="case-shot">
+          <img src="assets/franklin/03-how-it-works.png" alt="Section Comment ça marche — 3 étapes" loading="lazy" />
+          <figcaption>03 — Le parcours en 3 étapes, de la doc produit à la campagne.</figcaption>
+        </figure>
+
+        <figure class="case-shot">
+          <img src="assets/franklin/04-campagnes.png" alt="Liste des campagnes marketing générées" loading="lazy" />
+          <figcaption>04 — L'espace campagnes, avec progression et suivi par étapes.</figcaption>
+        </figure>
+
+        <figure class="case-shot">
+          <img src="assets/franklin/05-dashboard.png" alt="Marketing Dashboard avec KPIs — revenue, taux de conversion, ROI" loading="lazy" />
+          <figcaption>05 — Le dashboard&nbsp;: KPIs consolidés et évolution dans le temps.</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-block">
+        <h3>Ce que j'en retiens</h3>
+        <p>
+          Travailler à quatre sur une base de code vivante m'a appris à
+          arbitrer entre vitesse et qualité&nbsp;: découper les features en PR
+          livrables, écrire des tests là où ça compte, et garder une UX
+          cohérente malgré plusieurs mains sur le front.
+        </p>
+      </section>
+    </div>
+  </div>
+
+  <!-- MODALE — Marie-Louise Prugnat -->
+  <div
+    class="case-modal"
+    id="case-marie-louise"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="case-ml-title"
+    hidden
+  >
+    <div class="case-backdrop" data-close-case></div>
+    <div class="case-dialog" role="document">
+      <button
+        type="button"
+        class="case-close"
+        data-close-case
+        aria-label="Fermer l'étude de cas"
+      >×</button>
+
+      <header class="case-head">
+        <span class="kicker">Étude de cas · Site vitrine · Artiste</span>
+        <h2 id="case-ml-title">Marie-Louise Prugnat</h2>
+        <p class="case-tagline">
+          Un site vitrine sobre et contemplatif pour mettre en valeur l'œuvre
+          d'une sculptrice&nbsp;: galerie, expositions et contact.
+        </p>
+
+        <div class="case-meta">
+          <div>
+            <span>Période</span>
+            <strong>11/2024 — 01/2026</strong>
+          </div>
+          <div>
+            <span>Rôle</span>
+            <strong>Direction artistique &amp; dev front</strong>
+          </div>
+          <div>
+            <span>Client</span>
+            <strong>Marie-Louise Prugnat, sculptrice</strong>
+          </div>
+          <div>
+            <span>Livrables</span>
+            <strong>UX · UI · CMS · hébergement · Analytics</strong>
+          </div>
+        </div>
+      </header>
+
+      <section class="case-block">
+        <h3>Le besoin</h3>
+        <p>
+          Une artiste installée cherchait un site à la hauteur de son travail&nbsp;:
+          une vitrine qui laisse respirer les sculptures, rassemble ses
+          expositions et offre un point de contact clair pour galeristes et
+          collectionneurs.
+        </p>
+      </section>
+
+      <section class="case-block">
+        <h3>Ce que j'ai fait</h3>
+        <ul>
+          <li>Architecture du site et cartographie des contenus (accueil, artiste, galerie, expositions, contact).</li>
+          <li>Direction artistique&nbsp;: palette sobre, typographie, mise en page centrée sur les œuvres.</li>
+          <li>Intégration front et configuration CMS pour que l'artiste puisse mettre à jour sa galerie seule.</li>
+          <li>Mise en ligne, hébergement et suivi analytics (Google Analytics).</li>
+        </ul>
+      </section>
+
+      <section class="case-gallery">
+        <h3>Aperçu du site</h3>
+
+        <figure class="case-shot">
+          <img src="assets/marie-louise/01-home.png" alt="Page d'accueil du site Marie-Louise Prugnat avec une sculpture en carrousel" loading="lazy" />
+          <figcaption>01 — Accueil&nbsp;: mise en scène plein écran des œuvres.</figcaption>
+        </figure>
+
+        <figure class="case-shot">
+          <img src="assets/marie-louise/02-galerie.png" alt="Galerie de six sculptures en grille" loading="lazy" />
+          <figcaption>02 — Galerie&nbsp;: grille épurée qui laisse parler les œuvres.</figcaption>
+        </figure>
+
+        <figure class="case-shot">
+          <img src="assets/marie-louise/03-expositions.png" alt="Section Expositions listant les éditions 2023, 2022 et 2017 au Grand Palais" loading="lazy" />
+          <figcaption>03 — Expositions&nbsp;: un parcours lisible, année par année.</figcaption>
+        </figure>
+
+        <figure class="case-shot">
+          <img src="assets/marie-louise/04-contact.png" alt="Page Contact avec formulaire et coordonnées de l'artiste" loading="lazy" />
+          <figcaption>04 — Contact&nbsp;: formulaire simple et coordonnées directes.</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-block">
+        <h3>Ce que j'en retiens</h3>
+        <p>
+          Concevoir pour une artiste, c'est savoir s'effacer. J'ai appris à
+          arbitrer entre envies créatives et sobriété nécessaire, et à livrer
+          un outil que la cliente peut faire vivre sans moi.
+        </p>
+      </section>
+    </div>
+  </div>
 
   <script src="js/script.js"></script>
 </body>
